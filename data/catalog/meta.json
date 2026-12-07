@@ -1,8 +1,8 @@
 {
   "source": "https://github.com/buildcores/buildcores-open-db",
   "license": "CC BY-NC-SA 4.0",
-  "commit": "67aff50c41c87c80f523179cd06c944f45d2a7db",
-  "syncedAt": "2026-12-06T01:19:56.545Z",
+  "commit": "b50e32b2e81ef8b58f722f4c141ddc3b1aa6f15e",
+  "syncedAt": "2026-12-07T01:33:51.051Z",
   "counts": {
     "cpu": 789,
     "motherboard": 3697,
