@@ -1,16 +1,16 @@
 {
   "source": "https://github.com/buildcores/buildcores-open-db",
   "license": "CC BY-NC-SA 4.0",
-  "commit": "0504b6e02148e248156a333a1f59bec4bce86ab4",
-  "syncedAt": "2026-12-09T04:25:22.170Z",
+  "commit": "c53fc1cf300b4d73b34eaf391e7298eb265c34d4",
+  "syncedAt": "2026-12-10T08:39:03.116Z",
   "counts": {
-    "cpu": 789,
-    "motherboard": 3697,
-    "memory": 4733,
-    "video-card": 3895,
-    "internal-hard-drive": 3503,
-    "power-supply": 3307,
-    "case": 3824,
-    "cpu-cooler": 2437
+    "cpu": 790,
+    "motherboard": 3701,
+    "memory": 4750,
+    "video-card": 3904,
+    "internal-hard-drive": 3505,
+    "power-supply": 3317,
+    "case": 3838,
+    "cpu-cooler": 2451
   }
 }
